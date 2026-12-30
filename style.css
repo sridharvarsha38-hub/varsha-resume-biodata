@@ -1,0 +1,392 @@
+/* Global Styles & Theme Variables */
+:root {
+    --bg-color: #f4f6fb;
+    --card-bg: #ffffff;
+    --text-color: #1f2937;
+    --muted-text: #4b5563;
+    --primary: #4f46e5;
+    --primary-hover: #4338ca;
+    --border-color: #e5e7eb;
+    --table-header: #eef2ff;
+    --shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+body.dark-mode {
+    --bg-color: #0f172a;
+    --card-bg: #1e293b;
+    --text-color: #f1f5f9;
+    --muted-text: #cbd5e1;
+    --primary: #818cf8;
+    --primary-hover: #6366f1;
+    --border-color: #334155;
+    --table-header: #312e81;
+    --shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.container {
+    width: 90%;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+main.container {
+    flex: 1;
+    padding: 2rem 0 3rem;
+}
+
+/* Header & Navigation */
+.site-header {
+    background-color: var(--card-bg);
+    border-bottom: 1px solid var(--border-color);
+    box-shadow: var(--shadow);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.9rem 0;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--muted-text);
+    font-weight: 500;
+    padding: 0.35rem 0.7rem;
+    border-radius: 6px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #ffffff;
+    background-color: var(--primary);
+}
+
+/* Cards */
+.card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 1.8rem;
+    box-shadow: var(--shadow);
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 3rem 1.8rem;
+    margin-bottom: 2rem;
+}
+
+.hero h1 {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.highlight {
+    color: var(--primary);
+}
+
+.subtitle {
+    color: var(--muted-text);
+    margin-bottom: 1rem;
+    font-size: 1.05rem;
+}
+
+.intro {
+    max-width: 650px;
+    margin: 0 auto 1.6rem;
+    color: var(--muted-text);
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+/* Buttons */
+.btn,
+.btn-small {
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn {
+    padding: 0.65rem 1.3rem;
+    font-size: 0.95rem;
+}
+
+.btn-small {
+    padding: 0.4rem 0.85rem;
+    font-size: 0.85rem;
+    background-color: var(--table-header);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-hover);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--primary);
+    border: 1.5px solid var(--primary);
+}
+
+.btn-secondary:hover {
+    background-color: var(--table-header);
+}
+
+/* Home Quick Grid */
+.quick-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.25rem;
+}
+
+.info-card h2 {
+    color: var(--primary);
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.info-card p {
+    color: var(--muted-text);
+    font-size: 0.95rem;
+    margin-bottom: 0.9rem;
+}
+
+.text-link,
+.text-link-btn {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 0.95rem;
+    padding: 0;
+}
+
+.hidden-text {
+    display: none;
+    margin-top: 0.7rem;
+    padding-top: 0.7rem;
+    border-top: 1px dashed var(--border-color);
+}
+
+/* Resume & Bio-data Document Styles */
+.page-actions {
+    display: flex;
+    gap: 0.8rem;
+    justify-content: flex-end;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+}
+
+.document-card {
+    padding: 2.2rem;
+}
+
+.doc-header {
+    text-align: center;
+    border-bottom: 2px solid var(--primary);
+    padding-bottom: 1rem;
+    margin-bottom: 1.6rem;
+}
+
+.doc-header h1 {
+    font-size: 1.9rem;
+    letter-spacing: 1px;
+    color: var(--primary);
+}
+
+.doc-header p {
+    color: var(--muted-text);
+    margin-top: 0.25rem;
+    font-size: 0.95rem;
+}
+
+.resume-section,
+.biodata-section {
+    margin-bottom: 1.5rem;
+}
+
+.resume-section h2,
+.biodata-section h2 {
+    font-size: 1.15rem;
+    color: var(--primary);
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.35rem;
+    margin-bottom: 0.75rem;
+}
+
+.section-toggle {
+    cursor: pointer;
+    user-select: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.section-toggle::after {
+    content: "−";
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.section-toggle.collapsed::after {
+    content: "+";
+}
+
+.section-content ul,
+.skill-list {
+    padding-left: 1.3rem;
+}
+
+.section-content li {
+    margin-bottom: 0.35rem;
+}
+
+.project-item h3 {
+    font-size: 1rem;
+    margin-bottom: 0.2rem;
+}
+
+/* Tables */
+.data-table,
+.biodata-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 0.4rem;
+    font-size: 0.95rem;
+}
+
+.data-table th,
+.data-table td,
+.biodata-table th,
+.biodata-table td {
+    border: 1px solid var(--border-color);
+    padding: 0.65rem 0.85rem;
+    text-align: left;
+}
+
+.data-table thead th {
+    background-color: var(--table-header);
+    font-weight: 600;
+}
+
+.biodata-table th {
+    width: 35%;
+    background-color: var(--table-header);
+    font-weight: 600;
+}
+
+/* Declaration & Signature */
+.signature-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.signature-box {
+    text-align: right;
+}
+
+/* Footer */
+.site-footer {
+    text-align: center;
+    padding: 1rem 0;
+    color: var(--muted-text);
+    font-size: 0.9rem;
+    border-top: 1px solid var(--border-color);
+    background-color: var(--card-bg);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .document-card {
+        padding: 1.2rem;
+    }
+
+    .data-table,
+    .biodata-table {
+        font-size: 0.85rem;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .site-header,
+    .page-actions,
+    .site-footer,
+    .section-toggle::after {
+        display: none !important;
+    }
+
+    body {
+        background: #ffffff;
+        color: #000000;
+    }
+
+    .card {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+    }
+
+    .section-content {
+        display: block !important;
+    }
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Varsha S | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container nav-container">
+            <div class="logo">Varsha S</div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="biodata.html">Bio-data</a></li>
+                </ul>
+            </nav>
+            <button id="theme-toggle" class="btn-small" title="Toggle Light/Dark Mode">Dark Mode</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero card">
+            <h1>Hello, I'm <span class="highlight">Varsha S</span></h1>
+            <p class="subtitle">USN: <strong>4PM24CS174</strong> | Computer Science &amp; Engineering Student</p>
+            <p class="intro">
+                Welcome to my personal multi-page website! Here you can explore my academic
+                <strong>Resume</strong> and <strong>Bio-data</strong>. Beyond coding and technology,
+                I love <strong>singing</strong> as my favorite hobby.
+            </p>
+            <div class="hero-buttons">
+                <a href="resume.html" class="btn btn-primary">View Resume</a>
+                <a href="biodata.html" class="btn btn-secondary">View Bio-data</a>
+            </div>
+        </section>
+
+        <section class="quick-grid">
+            <div class="card info-card">
+                <h2>Resume</h2>
+                <p>Explore my career objective, education, technical skills, academic projects, and achievements.</p>
+                <a href="resume.html" class="text-link">Go to Resume &rarr;</a>
+            </div>
+            <div class="card info-card">
+                <h2>Bio-data</h2>
+                <p>View my personal information, academic qualifications, languages known, and declaration.</p>
+                <a href="biodata.html" class="text-link">Go to Bio-data &rarr;</a>
+            </div>
+            <div class="card info-card">
+                <h2>Hobby: Singing</h2>
+                <p>Music brings creativity and joy to my routine. Singing helps me stay refreshed, focused, and expressive.</p>
+                <button id="hobby-btn" class="text-link-btn">Read More &rarr;</button>
+                <p id="hobby-extra" class="hidden-text">
+                    I enjoy practicing vocals and listening to melodious songs during my free time.
+                    (You can edit this section to add your favorite genre or singing achievements!)
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="year">2026</span> Varsha S (4PM24CS174). All rights reserved.</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
